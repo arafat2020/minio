@@ -3,6 +3,8 @@
 import boto3
 from botocore.client import Config
 
+import utils.transport
+import utils.session
 s3 = boto3.client('s3',
         endpoint_url='http://localhost:9000',
         aws_access_key_id='YOUR-ACCESSKEYID',
